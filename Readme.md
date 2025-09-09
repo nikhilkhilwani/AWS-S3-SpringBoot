@@ -45,8 +45,13 @@ You'll need this file for connectiong AWS with SpringBoot Application
 
 1. Clone the repository
 
-		```git clone..  ``` 
-		```cd..  ``` 
+	```bash
+		git clone https://github.com/nikhilkhilwani/AWS-S3-SpringBoot.git  
+	``` 
+	
+	```bash
+		cd AWS-S3-SpringBoot  
+	``` 
 
 2. Configure AWS Credentials
 
